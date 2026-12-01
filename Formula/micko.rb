@@ -3,26 +3,26 @@
 class Micko < Formula
   desc "Keyboard-first terminal UI for Argo Workflows"
   homepage "https://github.com/ficaa1/micko"
-  version "0.9.0"
+  version "0.9.1"
   license "GPL-3.0-only"
   on_macos do
     on_arm do
-      url "https://github.com/ficaa1/micko/releases/download/v0.9.0/micko_0.9.0_darwin_arm64.tar.gz"
-      sha256 "d13e0da8e6dcb213ee2ede22a24294f7e77871bc62eb4bbc2c121a3a5fd6e27c"
+      url "https://github.com/ficaa1/micko/releases/download/v0.9.1/micko_0.9.1_darwin_arm64.tar.gz"
+      sha256 "e3421cdf12968608098b0c701c673623433ab6e1714e26d11647da8ed7442c8d"
     end
     on_intel do
-      url "https://github.com/ficaa1/micko/releases/download/v0.9.0/micko_0.9.0_darwin_amd64.tar.gz"
-      sha256 "2063efd6a31e52b5a99747a1503605021b936c7150b367e317380a0b57933b3f"
+      url "https://github.com/ficaa1/micko/releases/download/v0.9.1/micko_0.9.1_darwin_amd64.tar.gz"
+      sha256 "a4477e974c62779a7fa05118917ff14a42dc04f7b5eb82f5f06d435e7d16d344"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/ficaa1/micko/releases/download/v0.9.0/micko_0.9.0_linux_arm64.tar.gz"
-      sha256 "dd607fe5ac0acc884892f08302afb04ff284b66bd686eb143f8ec75f71632fe5"
+      url "https://github.com/ficaa1/micko/releases/download/v0.9.1/micko_0.9.1_linux_arm64.tar.gz"
+      sha256 "2ad1b0039b1464b20c52ee0cc2662937303fe3a811bf4b9419266ded7c893966"
     end
     on_intel do
-      url "https://github.com/ficaa1/micko/releases/download/v0.9.0/micko_0.9.0_linux_amd64.tar.gz"
-      sha256 "a0b0238692428864ab7d742111d7fa4f2d777b058cb6b75f1052b7748f386a4c"
+      url "https://github.com/ficaa1/micko/releases/download/v0.9.1/micko_0.9.1_linux_amd64.tar.gz"
+      sha256 "cf4ddc554d4911fbcbd4373d530c6139382f5b2e8ab26b6dae575bee1eac6364"
     end
   end
   def install
